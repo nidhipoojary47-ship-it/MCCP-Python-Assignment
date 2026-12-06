@@ -1,19 +1,50 @@
-# Simple Calculator-supports basic arithmetic operations 
+# Simple Calculator
 
-num1 = float(input("Enter first number: ")) 
-operator = input("Enter operator (+, -, *, /):")
-num2 = float(input("Enter second number: "))
+def add(a, b):
+    return a + b
 
-if operator == "+": 
-    print("Result:", num1 + num2) 
-elif operator == "-":
-    print("Result:", num1 - num2) 
-elif operator == "*": 
-    print("Result:", num1 * num2) 
-elif operator == "/":
-    if num2 != 0: 
-        print("Result:", num1 / num2) 
-    else: 
-        print("Cannot divide by zero.") 
-else: 
-    print("Invalid operator.")
+def subtract(a, b):
+    return a - b
+
+def multiply(a, b):
+    return a * b
+
+def divide(a, b):
+    if b != 0:
+        return a / b
+    else:
+        return "Cannot divide by zero."
+
+
+while True:
+    print("\n1. Add")
+    print("2. Subtract")
+    print("3. Multiply")
+    print("4. Divide")
+    print("5. Exit")
+
+    choice = int(input("Enter your choice: "))
+
+    if choice == 5:
+        print("Thank you!")
+        break
+
+    elif choice in [1, 2, 3, 4]:
+        num1 = float(input("Enter first number: "))
+        num2 = float(input("Enter second number: "))
+
+        if choice == 1:
+            print("Result:", add(num1, num2))
+
+        elif choice == 2:
+            print("Result:", subtract(num1, num2))
+
+        elif choice == 3:
+            print("Result:", multiply(num1, num2))
+
+        elif choice == 4:
+            print("Result:", divide(num1, num2))
+
+    else:
+        print("Invalid choice!")
+
