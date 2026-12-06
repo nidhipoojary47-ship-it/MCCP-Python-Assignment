@@ -1,4 +1,4 @@
-# Simple Calculator 
+# Simple Calculator-supports basic arithmetic operations 
 
 num1 = float(input("Enter first number: ")) 
 operator = input("Enter operator (+, -, *, /):")
