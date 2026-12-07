@@ -28,6 +28,6 @@ def reverse_number(n):
         reverse = reverse * 10 + digit
         n = n // 10
 
-    return sign * reverse
+    return sign * reverse 
 
 
