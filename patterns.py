@@ -12,4 +12,4 @@ for i in range(start,end+1):
                 break 
         else:
             print(i,end=" ") 
-print()
+print() 
